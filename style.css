@@ -1,0 +1,56 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-image: url("mortal-kombat-ii-5120x2880-23245.png");
+    background-attachment: fixed;
+    background-size:cover;
+
+    
+}
+
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    padding-top: 20px;
+
+}
+    
+.navbar ul li{
+ font-size:20px;
+ display: inline;
+
+     
+}
+
+.navbar ul li a {
+text-decoration: none;
+ transition: 0.4s;
+padding-right: 20px;
+color: rgba(245, 243, 243, 0.884);
+
+
+} 
+.hero {
+  height: 400px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color:transparent;
+  font-size:80px;
+  -webkit-text-stroke: 2px rgb(214, 223, 214);
+}
+.logo{
+   padding-left: 10px;
+   color:greenyellow;
+   font-weight: bold;
+    font-size: 20px;
+}
+
+
+.navbar ul li a:hover {
+ color:greenyellow;
+}
